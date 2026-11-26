@@ -1,0 +1,7 @@
+# medical-iot-load-testing
+
+Portfolio project placeholder. Implementation has not started.
+
+Part of [MyPortfolioProjects](https://github.com/TaofeekAO/MyPortfolioProjects).
+
+See AGENTS.md for contribution instructions. The initial setup branch is `chore/bootstrap`.
